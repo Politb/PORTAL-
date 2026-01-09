@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>layout1</title> <!-- Títol de la pàgina -->
+  <style>
+    /* Restableix marges i paddings per defecte, i defineix el model de caixa */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Defineix el padding global del cos de la pàgina */
+
+    body {
+      padding: 100px 300px;
+    }
+
+    /* Estils generals per a taules, capçaleres i cel·les */
+
+    table,
+    th,
+    td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      background-color: rgb(118, 174, 156);
+      padding: 5px;
+    }
+
+    /* Estil de la capçalera (header) */
+
+    .header {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    /* Estil del peu de pàgina (footer) */
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+    }
+
+    /* Estil del títol h1 */
+
+    h1 {
+      font-size: medium;
+      font-weight: 200;
+    }
+
+    /* Estil per a les imatges de la capçalera */
+
+    .header img {
+      max-width: 80px;
+      margin: 20px;
+    }
+
+    /* Estil de la llista de navegació */
+
+    .link {
+      list-style: none;
+      margin-right: 80px;
+      margin-top: 10px;
+    }
+
+    /* Estil general per als enllaços */
+
+    a {
+      color: black;
+      text-decoration: none;
+    }
+
+    /* Classe per a la columna de navegació */
+
+    .link_case {
+      background-color: rgba(230, 85, 85, 0.887);
+      align-content: flex-start;
+
+    }
+
+    /* Classe per a la secció central (lorem) */
+
+    .lorem {
+      background-color: rgb(88, 138, 122);
+      align-content: flex-start;
+    }
+
+    /* Classe per a la columna de notícies */
+
+    .noticia {
+      background-color: rgba(221, 143, 143, 0.887);
+      align-content: flex-start;
+    }
+
+    /* Estil per als paràgrafs dins de notícies */
+
+    .noticia>p {
+      padding: 10px 0px;
+    }
+  </style>
+</head>
+<!-- Taula que estructura el disseny de la pàgina -->
+
+<body>
+  <table>
+    <!-- Primera fila de la taula: capçalera -->
+
+    <tr>
+      <td colspan="3"> <!-- Uneix tres columnes -->
+        <div class="header">
+          <img src="../imatges/logo.png" />
+          <h1>
+            Pagina Layout2 feta per Pol Guerrero González <!-- Títol de la pàgina -->
+          </h1>
+        </div>
+      </td>
+    </tr>
+    <!-- Segona fila: cos de la pàgina -->
+
+    <tr>
+      <!-- Columna esquerra: Menú de navegació -->
+
+      <td class=link_case>
+        <ul class="link">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="taules.html"> Taules </a></li>
+          <li><a href="enllacos.html">Enllacos</a></li>
+          <li><a href="javascript.html">Java Script</a></li>
+          <li><a href="layout1.html">Layout</a></li>
+          <li><a href="layout2.html">Layout2</a></li>
+          <li><a href="formulari.html">Formulari</a></li>
+        </ul>
+      </td>
+      <!-- Columna central: Contingut principal -->
+
+      <td class="lorem">
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias
+          molestias minima sit natus debitis dolorem in sint tempora tenetur
+          cumque velit repudiandae officia, animi reprehenderit dignissimos
+          dolores quasi voluptates fugiat. Lorem ipsum, dolor sit amet
+          consectetur adipisicing elit. Recusandae incidunt molestias quo
+          suscipit soluta earum in nulla illum deserunt maxime! Laboriosam
+          repellendus, labore blanditiis suscipit neque iure aperiam molestiae
+          consectetur! Lorem ipsum dolor sit amet consectetur adipisicing
+          elit. Tempora iure quaerat eaque deleniti, numquam unde adipisci
+          sapiente ipsum nostrum distinctio odit, fugiat in odio doloremque
+          sint impedit, rem aliquid laborum!
+        </p> <br>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias
+          molestias minima sit natus debitis dolorem in sint tempora tenetur
+          cumque velit repudiandae officia, animi reprehenderit dignissimos
+          dolores quasi voluptates fugiat. Lorem ipsum, dolor sit amet
+          consectetur adipisicing elit. Recusandae incidunt molestias quo
+          suscipit soluta earum in nulla illum deserunt maxime! Laboriosam
+          repellendus, labore blanditiis suscipit neque iure aperiam molestiae
+          consectetur! Lorem ipsum dolor sit amet consectetur adipisicing
+          elit. Tempora iure quaerat eaque deleniti, numquam unde adipisci
+          sapiente ipsum nostrum distinctio odit, fugiat in odio doloremque
+          sint impedit, rem aliquid laborum!
+        </p>
+      </td>
+      <!-- Columna dreta: Últimes notícies -->
+
+      <td class="noticia">
+        <h4>Darrera noticia 1</h4>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam
+          impedit, doloremque pariatur veniam tempora iste nostrum vel.
+        </p>
+        <h4>Darrera noticia 2</h4>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aperiam
+          impedit, doloremque pariatur veniam tempora iste nostrum vel.
+        </p>
+      </td>
+    </tr>
+    <!-- Tercera fila: Peu de pàgina -->
+
+    <tr>
+      <td colspan="3"> <!-- Uneix tres columnes -->
+        <div class="footer">
+          <strong> Realitzat per:</strong> <!-- Títol del peu de pàgina -->
+          <p>Pol Guerrero Gonzalez</p> <!-- Nom de l'autor -->
+
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>

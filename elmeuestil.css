@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main {
+    border: 1.5px solid blue;
+}
+
+body {
+    padding: 30px;
+}
+
+header {
+    width: 100%;
+    padding: 10px 50px;
+    justify-content: space-between;
+    align-items: center;
+    color: blue;  
+}
+
+.imatge_css{
+    height: 0px;
+    width: 75px;
+    top: 0;
+    left: 90%;
+    position: absolute;
+    margin-top: 3%;
+}
+
+h2 {
+    padding: 10px;
+}
+
+main {
+    margin: 0px 50px;
+    border: 2px solid blue;
+}
+
+.nav_form {
+    position: absolute;
+    top: 130px;
+    padding: 20px;
+    background-color: blue;
+    text-align: center;
+    width: 89.50%;
+    margin-left: -2px;
+    margin-right: -100px;
+}
+
+
+
+a {
+    color: rgb(137, 164, 234);
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+}
+
+img {
+    max-height: 90px;
+}
+
+
+
+h3 {
+    color: blue;
+}
+
+form {
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    top: 60px;
+}
+
+
+legend {
+    color: blue;
+    padding: 10px;
+    font-weight: 600;
+}
+
+.footform {
+    width: 93.15%;
+    height: 50px;
+    background-color: blue;
+    text-align: center;
+    color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+button {
+    background-color: #0000ff; 
+    color: rgb(180, 198, 243); 
+    border: none; 
+    width: 800px; 
+    height: 40px;
+    font-size: 16px; 
+    font-weight: bold; 
+    border-radius: 5px; 
+    text-align: center; 
+    margin-left: 1px; 
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #0000cc; 
+}
+
+
+fieldset {
+    border: 1px solid blue; 
+    padding: 15px;
+    border-radius: 5px;
+    width: 100%;
+    top: 100px;
+}
+
+.cognoms_form {
+    position: absolute;
+    top: 0%;
+}
+
+.correu_form {
+    position: absolute;
+    top: 53.50%;
+    left: 7.5%;
+}
+
+.residencia_form {
+    position: absolute;
+    top: 60%;
+    left: 55.5%;
+}
+
+legend {
+    font-weight: bold;
+}
+
+label {
+    margin-bottom: 5px;
+}
+
+textarea {
+    border-radius: 5px;
+    height: 120px;
+    width: 99%;
+    padding: 5px;
+    border: 1px solid blue;
+}
+ 
+.maincontainer{
+    background-color: rgb(17, 227, 255);
+    width: 100%;
+    height: 600px;
+    top: 50px;
+    position: absolute;
+    margin-top: 50px;
+    border: 2px solid blue;
+}
+
+.header {
+    background-color: white;
+    width: 100%;
+    height: 150px;
+    top: 0;
+    left: 0;
+    position: absolute;
+    color: blue;
+    text-align: center;
+    background-color: white;
+}
+
+.logoitb{
+    float: left;
+    height: 80px;
+    width: auto;
+}
+
+.imatgecss{
+    height: 150px;
+    width: auto;
+    top: 0;
+    left: 90%;
+    position: absolute;
+}
+
+
+.footer {
+    background-color: white;
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    top: 110%;
+    text-align: center;
+    margin-right: 50px;
+    padding-right: 30px;
+}
+
+.nav{
+    width: 15%;
+    height: 100%;
+    position: absolute;
+    top: 15%;
+    left: 0px;
+    text-align: left;
+    background-color: blue;
+}
+
+.article{
+    position: absolute;
+    top: 15%;
+    left: 15%;
+    width: 70%;
+    height: 100%;
+    background-color: white;
+    border: 2px solid blue;
+}
+
+.aside{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 15%;
+    left: 85%;
+    
+}
+
+.aside1{
+    width: 15%;
+    height: 50%;
+    background-color: rgb(131, 52, 52);
+    border: 2px solid blue;
+    background-color: white;
+}
+
+.aside2{
+    width: 15%;
+    height: 50%;
+    background-color: rgb(235, 8, 8);
+    border: 2px solid blue;
+    background-color: white;
+    padding-left: 15px;
+    padding-top: 5px;
+}
+
+ul{
+    color: aquamarine;
+    padding-top: 30px;
+    font-size: 18px;
+}
+
+.body{
+    padding: 0;
+    margin: 0;
+    position: relative;
+    height: 100vh;
+}
+
+.titollayout{
+    text-align: center;
+    margin-right: 45px;
+}
+
+.nav a{
+    margin-top: 10px;
+}
+
+.fetper{
+    background-color: blue;
+    width: 102.09%;
+    color: white;
+    height: 50px;
+    padding-top: 20px;
+}
+
+.UF5{
+    text-align: left;
+    padding: 20px;
+}
+
+.latest{
+    font-size: 30px;
+    text-align: center;
+    color: blue;
+}
+
+.loremaside1{
+    margin: 50px;
+    padding-bottom: 85%;  
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.titolitb{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.messi{
+    width: 600px;
+    margin-left: 23%;
+    margin-bottom: 20px;
+}
+
+
+.primerlorem{
+    font-size: 20px;
+}
+
+.segonlorem{
+    font-size: 20px;
+
+}
+
+.titol_aside2{
+    text-align: center;
+}
+
+.botoenviar1{
+    width: 150px;
+    height: 45px;
+    background-color: rgb(59, 59, 176);
+    border-radius: 2px;
+}
+
+#correu{
+    border-radius: 3px;
+    border-color:rgb(59, 59, 176);
+    height: 40px;
+}
+
+#password{
+    border-radius: 3px;
+    border-color: rgb(59, 59, 176);
+    height: 40px;
+}
+
+.PORTAL{
+    color: rgb(243, 247, 247);
+    margin-bottom: 25px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.titolformulari{
+    text-align: center;
+}
+
+.titolcons{
+    margin-top: 200px;
+}

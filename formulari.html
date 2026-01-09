@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Formulari</title>
+    <link rel="stylesheet" href="../css/elmeuestil.css" />
+    <style>
+      .formulari1 {
+        text-align: center;
+        margin-left: 20px;
+      }
+
+      #titol_formulari {
+       padding: 10px;
+       text-align: center;
+      }
+
+      .botoreset {
+        margin-left: 1px;
+        width: 49%;
+      }
+
+      .botoenviar {
+        margin-left: 1px;
+        width: 49%;
+      }
+
+      .consulta {
+        border-color: blue;
+        width: 70%;
+        margin-bottom: 10px;
+      }
+
+      .BCN {
+       margin-left: 10px;
+       margin-top: 5px;
+      }
+
+      .header{
+        margin-top: 20px;
+      }
+
+      .inputcognom {
+        position: relative;
+        left: 50%;
+        top: -48px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header">
+      <img class="logoitb" src="../imatges/logoitb.jpg" />
+      <h1 class="titolformulari">BENVINGUTS A L'EXERCICI FORMULARI</h1>
+      <h6 class="subtitol">VERSIÓ AMB CSS DE L'EXERCICI FORMULARI DE LA PRÀCTICA UF5_PR1_HTML</h6>
+      
+      <img class="imatgecss" src="../imatges/logocss.png" />
+      <br>
+      <h6 class="UF5">UF5 - PRÀCTICA 2 CSS BÀSIC</h6>
+    </div>
+    <!-- Barra de navegació amb enllaços a diferents pàgines -->
+    <main>
+    <nav class="nav_form">
+          <a class="formulari1" href="index.html">Home</a>
+          <a class="formulari1" href="taules.html"> Taules </a>
+          <a class="formulari1" href="enllacos.html">Enllacos</a>
+          <a class="formulari1" href="javascript.html">Java Script</a>
+          <a class="formulari1" href="layout1.html">Layout</a>
+          <a class="formulari1" href="layout2.html">Layout2</a>
+          <a class="formulari1" href="formulari.html">Formulari</a>
+    </nav>
+    <div id="titol_formulari">
+         <h3 class="titolcons">CONSULTES</h3>
+    </div>  
+    <form>
+      <fieldset>
+        <legend>
+          DADES PERSONALS
+        </legend>
+        <div style="margin-right: 10px; width: 49%;margin-top: -6px;">
+          <label for="nom">Nom</label>
+          <input style="width: 100%; border:1px solid blue; padding:6px; border-radius: 5px;" type="text" name="nom" placeholder="Nom" />
+        </div>
+        <div class="inputcognom" style="margin-right: 10px; width: 49%;">
+          <label style=" display:10px;" for="cognoms">Cognoms</label>
+          <input style="width: 100%; border:1px solid blue; padding:6px; border-radius: 5px;" type="text" name="cognoms" placeholder="Cognoms"/>
+        </div>
+        <div class="correu_form">
+          <label class="margin-top:10px;" for="email">Correu</label>
+          <input style="width: 99%; border:1px solid blue; padding:6px; border-radius: 5px;" type="email" name="email" placeholder="correu" />
+        </div>
+
+        <div style="margin-right: 20px; width: 48%;margin-top: 15px;">
+          <label style="margin-top:10px;" for="edad">Franja d'edat</label>
+        <select style="width: 100%; border:1px solid blue; padding:6px; border-radius: 5px; background-color:rgb(242, 241, 241)" id="edad" name="edad">
+          <option>Menor 16</option>
+          <option>Major de 16</option>
+        </select>
+        </div>
+        <div class="residencia_form" style="margin-right: 20px; width: 48%;">
+          <label style="width: 40%; margin-top:10px;" for="residencia">Zona de residència</label><br><br>
+          <input class="BCN" type="radio" id="Barcelona_Ciutat" name="residencia" checked/>
+          <span style="color: blue;">Barcelona</span>
+          <input class="BCN" type="radio" id="Baix_Llobregat" name="residencia" />
+          <span style="color: blue;">Baix llobregat </span>
+          <input class="BCN" type="radio" id="Resta" name="residencia" />
+          <span style="color: blue;">Resta</span>
+        </div>
+      </fieldset>
+        <br />
+      <fieldset>
+        <legend>DETALLS DE LA CONSULTA</legend>
+        <label class="llenguatge" for="llenguatge">Llenguatge de programació </label>
+        <div style="padding: 20px;">
+          <input type="checkbox" id="php" name="llenguatge" />
+          <span style="color: blue; padding:5px;" >PHP</span>
+          <input type="checkbox" id="JavaScript" name="llenguatge" />
+          <span style="color: blue; padding:5px;">Javascript</span>
+          <input type="checkbox" id="Python" name="llenguatge" />
+          <span style="color: blue; padding:5px;">Python</span>
+        </div>
+        <label class="consulta">Escriu la teva consulta</label>
+        <textarea placeholder="Escriu la teva consulta aqui"></textarea>
+      </fieldset>
+      <button class="botoenviar">Enviar</button>
+      <button class="botoreset">Restablecer</button>
+    </form>
+    </main>
+    <footer class="footform">
+        <p>Realitzat per: <strong> POL GUERRERO - SMX2A<strong></p>
+    </footer>
+  </body>
+</html>
